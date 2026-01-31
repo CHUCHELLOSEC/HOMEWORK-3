@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        // Задача 1
+        // Задача 1 Домашка
         System.out.println("Задача 1:");
         int intVar = 40000;
         byte byteVar = 22;
